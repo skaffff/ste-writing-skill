@@ -92,6 +92,11 @@ or edits documentation. You can also:
 
 ## Attribution and disclaimer
 
+The idea for this skill comes from Doogal Simpson ([doogal.dev](https://doogal.dev/)), who
+proposed Simplified Technical English as the fix for AI-agent jargon. Refer to his article
+[Fix AI Agent Jargon with Simplified Technical
+English](https://doogal.dev/enforce-simplified-technical-english-ai-agents).
+
 This is an unofficial distillation of ASD-STE100 Issue 9 for software documentation. It is
 not affiliated with, or endorsed by, the Aerospace, Security and Defence Industries
 Association of Europe (ASD). ASD-STE100 Simplified Technical English is a registered
